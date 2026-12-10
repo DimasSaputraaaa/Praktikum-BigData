@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1796896805531,"sparkVersion":"3.5.9","uid":"OneHotEncoder_6200b5f3c2ed","paramMap":{"outputCols":["kategori_vec","kota_vec","metode_vec"],"inputCols":["kategori_idx","kota_idx","metode_idx"]},"defaultParamMap":{"outputCol":"OneHotEncoder_6200b5f3c2ed__output","dropLast":true,"handleInvalid":"error"}}
