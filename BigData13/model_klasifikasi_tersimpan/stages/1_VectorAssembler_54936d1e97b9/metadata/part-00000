@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1796896110182,"sparkVersion":"3.5.9","uid":"VectorAssembler_54936d1e97b9","paramMap":{"inputCols":["unit_terjual","harga_satuan","kategori_idx"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_54936d1e97b9__output"}}
